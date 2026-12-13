@@ -1,17 +1,17 @@
 # Physics Commons Problem 19 — Low-autocorrelation sequences in the Bernasconi model
 
-## Result (current, campaign still running — final numbers updated before posting)
+## Result (n=455/493 search still running; results will follow as a comment on the issue)
 
 | n | Our best E | Merit factor F | Frozen record R (2026-11-05) | Milestone |
 |---|---:|---:|---:|---|
-| 451 | 18617 | 5.4628 | 12625 | L0 (valid) |
-| 455 | pending | — | 13043 | — |
-| 493 | pending | — | 15622 | — |
+| 451 | 18401 | 5.5269 | 12625 | L0 (valid) |
+| 455 | running | — | 13043 | — |
+| 493 | running | — | 15622 | — |
 
-Official checker verdict on `submission/sequences.json` (n=451, E=18617):
+Official checker verdict on `submission/sequences.json` (n=451, E=18401):
 
 ```
-{"best_length": 451, "level": "A", "message": "exact finite energy upper bound verified; using built-in records fallback", "milestone": "L0", "records_version": "f1a47124ec73", "results": [{"energy": 18617, "length": 451, "merit_factor": 5.462775957458237, "merit_factor_exact": "203401/37234", "milestone": "L0", "score": 14.875919, "score_exact": "276945/18617"}], "score": 14.875919, "score_exact": "276945/18617", "valid": true}
+{"best_length": 451, "level": "A", "message": "exact finite energy upper bound verified; using built-in records fallback", "milestone": "L0", "records_version": "f1a47124ec73", "results": [{"energy": 18401, "length": 451, "merit_factor": 5.526900711917831, "merit_factor_exact": "203401/36802", "milestone": "L0", "score": 15.089669, "score_exact": "277665/18401"}], "score": 15.089669, "score_exact": "277665/18401", "valid": true}
 ```
 
 Honest assessment: these are valid, exactly verified constructions above the frozen
