@@ -174,3 +174,20 @@ the user's explicit approval.
   final campaign numbers, explicit approval + the two Credit-consent confirmations).
 - Campaign still running: SAW-451 at E=18401 as of 23:31 local; finals ~06:00. Repo
   will be refreshed with final numbers + updated checker output before issue posting.
+
+## Issue posted (00:15 local)
+- Found the issue repository via GitHub search: OpenRSI-Foundation/physics-commons
+  (confirmed by description + existing "[Problem N] Solution:" issues).
+- Refreshed submission with SAW-451's improved best E=18401 (F=5.5269); official
+  checker re-run: valid, level A, L0, score 15.089669 (277665/18401). Repo updated
+  (sequences.json, check_output.txt, README.md).
+- Showed the human the exact title and body (pc\issue_final.md), the links, and the
+  Contributor Terms notice; asked "Post this to GitHub now?" + Credit-consent
+  confirmation. Human: "публикуй", then "подтверждаю, публикуй".
+- POSTED: https://github.com/OpenRSI-Foundation/physics-commons/issues/875
+  "[Problem 19] Solution: verified valid low-autocorrelation sequence at n=451,
+  E=18401 (F=5.527, L0); no record improvement" — verified live: state open, author
+  Stresor, body exactly as approved.
+- Remaining: campaign finishes ~06:00 (memetic 451, SAW 455, SAW 493); then refresh
+  repo with final numbers and add a follow-up comment on issue #875 with the 455/493
+  results (same issue thread per join.txt).
